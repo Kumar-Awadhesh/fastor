@@ -1,0 +1,421 @@
+*{
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+.signup-wrapper {
+  min-height: 100vh;
+  background-color: gainsboro;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (min-width: 640px) {
+  .signup-wrapper {
+    padding: 16px;
+  }
+}
+
+.mobile-container {
+  width: 100%;
+  max-width: 412px;
+  min-height: 100vh;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0px 10px 15px silver;
+  overflow: hidden;
+  position: relative;
+}
+
+@media (min-width: 640px) {
+  .mobile-container {
+    min-height: 840px;
+  }
+}
+
+/* Upper Content Area */
+.content-area {
+  flex: 1;
+  padding: 32px 24px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.back-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: transparent;
+  border: none;
+  padding: 0px;
+  color: orangered;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  opacity: 0.8;
+}
+
+.back-btn:focus {
+  outline: none;
+}
+
+.back-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.signup-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: navy;
+  margin-top: 24px;
+  margin-bottom: 0px;
+  line-height: 32px;
+}
+
+.signup-subtitle {
+  font-size: 14px;
+  color: dimgray;
+  font-weight: normal;
+  line-height: 22px;
+  margin-top: 10px;
+  margin-bottom: 0px;
+}
+
+/* Mobile Number Input */
+.input-section {
+  margin-top: 32px;
+}
+
+.phone-input-box {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background-color: whitesmoke;
+  border: 1px solid lightgray;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.phone-input-box:focus-within {
+  border-color: orangered;
+}
+
+.country-code {
+  font-size: 18px;
+  font-weight: bold;
+  color: navy;
+}
+
+.input-divider {
+  margin-left: 14px;
+  margin-right: 14px;
+  height: 24px;
+  width: 2px;
+  background-color: orangered;
+}
+
+.phone-display {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  font-size: 18px;
+  color: navy;
+  user-select: none;
+}
+
+.phone-value {
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.phone-placeholder {
+  color: darkgray;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.spacer {
+  flex-grow: 1;
+}
+
+/* CTA Button & Disclaimer */
+.cta-section {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.otp-btn {
+  width: 100%;
+  background-color: orangered;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0px 4px 6px silver;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.otp-btn:hover {
+  background-color: darkorange;
+}
+
+.otp-btn:active {
+  background-color: tomato;
+}
+
+.terms-text {
+  font-size: 11px;
+  color: gray;
+  text-align: center;
+  margin-top: 14px;
+  margin-bottom: 0px;
+  line-height: 16px;
+}
+
+.terms-link {
+  font-weight: bold;
+  color: darkslategray;
+  cursor: pointer;
+}
+
+.terms-link:hover {
+  text-decoration: underline;
+}
+
+/* Custom On-Screen Keypad Footer */
+.keypad-footer {
+  background-color: lightgray;
+  padding: 10px 10px 24px;
+}
+
+.keypad-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  max-width: 448px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.keypad-btn {
+  background-color: white;
+  border: none;
+  border-radius: 7px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  box-shadow: 0px 1px 2px silver;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.keypad-btn:hover {
+  background-color: whitesmoke;
+}
+
+.keypad-btn:active {
+  background-color: gainsboro;
+}
+
+.keypad-num {
+  font-size: 25px;
+  font-weight: normal;
+  color: black;
+  line-height: 25px;
+}
+
+.keypad-letters {
+  font-size: 9px;
+  font-weight: bold;
+  color: gray;
+  letter-spacing: 1px;
+  margin-top: 2px;
+  height: 10px;
+}
+
+.keypad-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.backspace-btn {
+  background-color: transparent;
+  border: none;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.backspace-btn:hover {
+  background-color: silver;
+}
+
+.backspace-btn:active {
+  background-color: darkgray;
+}
+
+.backspace-icon {
+  width: 24px;
+  height: 24px;
+  color: black;
+}
+
+.otp-wrapper {
+  min-height: 100vh;
+  background-color: gainsboro;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.otp-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: navy;
+  margin-top: 24px;
+  margin-bottom: 0px;
+  line-height: 32px;
+}
+
+.otp-subtitle {
+  font-size: 14px;
+  color: dimgray;
+  font-weight: normal;
+  line-height: 20px;
+  margin-top: 10px;
+  margin-bottom: 0px;
+}
+
+.otp-phone {
+  font-size: 14px;
+  color: navy;
+  font-weight: bold;
+  line-height: 20px;
+  margin-top: 2px;
+  margin-bottom: 0px;
+}
+
+/* 6-Digit OTP Boxes */
+.otp-boxes-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28px;
+  gap: 6px;
+}
+
+.otp-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.otp-box {
+  width: 44px;
+  height: 50px;
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px;
+  cursor: pointer;
+}
+
+.otp-box-active {
+  border-color: silver;
+}
+
+.otp-digit {
+  font-size: 20px;
+  font-weight: bold;
+  color: navy;
+}
+
+.otp-cursor {
+  width: 1px;
+  height: 22px;
+  background-color: orangered;
+}
+
+.otp-dash {
+  font-size: 16px;
+  color: gray;
+  padding-left: 2px;
+  padding-right: 2px;
+  user-select: none;
+}
+
+/* Resend Timer */
+.resend-row {
+  font-size: 13px;
+  color: dimgray;
+  margin-top: 16px;
+  margin-bottom: 0px;
+  line-height: 18px;
+}
+
+.resend-timer {
+  color: orangered;
+  font-weight: 500;
+}
+
+.resend-link {
+  background-color: transparent;
+  border: none;
+  padding: 0px;
+  color: orangered;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.continue-btn {
+  width: 100%;
+  background-color: orangered;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 16px;
+  border: none;
+  border-radius: 12.5px;
+  box-shadow: 0px 4px 6px silver;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background-color: darkorange;
+}
+
+.continue-btn:active {
+  background-color: tomato;
+}
