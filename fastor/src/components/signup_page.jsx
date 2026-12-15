@@ -1,8 +1,10 @@
 import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 
 
 const SignUp = () => {
     const [phoneNumber, setPhoneNumber] = useState("");
+    const navigate = useNavigate();
 
     const handleKeyPress = (num) => {
         if (phoneNumber.length < 10) {
@@ -18,6 +20,7 @@ const SignUp = () => {
         e.preventDefault();
         if (phoneNumber.length === 10) {
             alert(`Sending OTP to +91 ${phoneNumber}`);
+            navigate("/otp_verify")
         } else {
             alert("Please enter a valid 10-digit mobile number");
         }

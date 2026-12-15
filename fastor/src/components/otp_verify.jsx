@@ -1,10 +1,13 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 
 const VerifyOpt = ({ phoneNumber = "+91 12345 67890" }) => {
     const [otpDigits, setOtpDigits] = useState(["", "", "", "", "", ""]);
     const [activeIndex, setActiveIndex] = useState(0);
     const [secondsLeft, setSecondsLeft] = useState(30);
+
+    const navigate = useNavigate();
 
     useEffect(() => {
         if (secondsLeft <= 0) return;
@@ -54,6 +57,7 @@ const VerifyOpt = ({ phoneNumber = "+91 12345 67890" }) => {
         const code = otpDigits.join("");
         if (code.length === 6) {
             alert(`Verifying code: ${code}`);
+            navigate("/foods")
         } else {
             alert("Please enter all 6 digits");
         }
