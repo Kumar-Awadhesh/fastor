@@ -803,7 +803,7 @@
 
 .mobile-detail-frame {
   width: 100%;
-  max-width: 412px;
+  max-width: 410px;
   min-height: 100vh;
   background-color: white;
   display: flex;
